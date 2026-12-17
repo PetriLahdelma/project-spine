@@ -23,7 +23,6 @@ jobs:
       matrix:
         runner:
           - [self-hosted, linux, arm64, project-spine, macmini]
-          - [self-hosted, linux, amd64, project-spine, gaming-pc]
     runs-on: ${{ matrix.runner }}
     timeout-minutes: 15
     steps:
